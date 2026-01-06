@@ -174,7 +174,7 @@
             const errorDiv = document.getElementById('errorMessage');
 
             try {
-                const response = await fetch(`http://localhost:8000/api/register?username=${username}&email=${email}&password=${password}&full_name=${fullname}`, {
+                const response = await fetch(`/api/register?username=${username}&email=${email}&password=${password}&full_name=${fullname}`, {
                     method: 'POST'
                 });
 

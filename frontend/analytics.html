@@ -154,7 +154,7 @@
         // Load Analytics Data
         async function loadAnalytics() {
             try {
-                const response = await fetch('http://localhost:8000/api/analytics/violations');
+                const response = await fetch('/api/analytics/violations');
                 const data = await response.json();
 
                 document.getElementById('totalCameras').innerText = data.cameras_count;
@@ -257,7 +257,7 @@
             }
 
             try {
-                const response = await fetch(`http://localhost:8000/api/vehicle/${vehicleNumber}`);
+                const response = await fetch(`/api/vehicle/${vehicleNumber}`);
                 const data = await response.json();
 
                 resultDiv.style.display = 'block';

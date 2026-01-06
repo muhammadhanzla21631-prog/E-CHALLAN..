@@ -1,6 +1,6 @@
 // ==================== API UTILITIES ====================
 
-const API_BASE_URL = 'http://localhost:8000';
+const API_BASE_URL = ''; // Use relative path for Docker proxy
 
 // Generic API call wrapper with error handling
 async function apiCall(endpoint, options = {}) {

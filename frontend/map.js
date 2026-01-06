@@ -29,7 +29,7 @@ const inactiveIcon = L.icon({
 
 async function loadCameras() {
     try {
-        const response = await fetch('http://localhost:8000/api/cameras');
+        const response = await fetch('/api/cameras');
         const cameras = await response.json();
 
         // Update total count
@@ -258,7 +258,7 @@ async function uploadImage() {
     resultElement.style.color = "var(--text-muted)";
 
     try {
-        const res = await fetch("http://localhost:8000/predict", {
+        const res = await fetch("/predict", {
             method: "POST",
             body: formData
         });
@@ -398,7 +398,7 @@ let currentFilter = 'all';
 const originalLoadCameras = loadCameras;
 loadCameras = async function () {
     try {
-        const response = await fetch('http://localhost:8000/api/cameras');
+        const response = await fetch('/api/cameras');
         const cameras = await response.json();
 
         allCameras = cameras; // Store globally

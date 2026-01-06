@@ -845,7 +845,7 @@
             errorDiv.style.display = 'none';
 
             try {
-                const response = await fetch(`http://localhost:8000/api/login?username=${username}&password=${password}`, {
+                const response = await fetch(`/api/login?username=${username}&password=${password}`, {
                     method: 'POST'
                 });
 

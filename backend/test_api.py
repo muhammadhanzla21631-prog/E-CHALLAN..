@@ -44,7 +44,7 @@ def test_get_cameras():
             cameras = response.json()
             log(f"Successfully fetched {len(cameras)} cameras.", "SUCCESS")
             if len(cameras) > 0:
-                log(f"Sample Camera: {cameras[0]['location'] or cameras[0]['address']} (Status: {cameras[0]['status']})", "INFO")
+                log(f"Sample Camera: {cameras[0].get('location') or cameras[0].get('address')} (Status: {cameras[0].get('status')})", "INFO")
             return True
         else:
             log(f"Failed to fetch cameras. Status: {response.status_code}", "ERROR")
